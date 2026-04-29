@@ -7,7 +7,7 @@ default-members = ["crates/kount"]
 version = "0.0.0"
 edition = "2021"
 license = "MIT"
-repository = "https://github.com/karva-dev/kount"
+repository = "https://github.com/MatthewMckee4/kount"
 
 [workspace.lints.clippy]
 pedantic = { level = "warn", priority = -2 }

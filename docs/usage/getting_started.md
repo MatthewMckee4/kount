@@ -4,10 +4,10 @@
 
 ```bash
 # On macOS and Linux.
-curl --proto '=https' --tlsv1.2 -LsSf https://github.com/karva-dev/kount/releases/latest/download/kount-installer.sh | sh
+curl --proto '=https' --tlsv1.2 -LsSf https://github.com/MatthewMckee4/kount/releases/latest/download/kount-installer.sh | sh
 
 # On Windows.
-powershell -ExecutionPolicy Bypass -c "irm https://github.com/karva-dev/kount/releases/latest/download/kount-installer.ps1 | iex"
+powershell -ExecutionPolicy Bypass -c "irm https://github.com/MatthewMckee4/kount/releases/latest/download/kount-installer.ps1 | iex"
 ```
 
 ## Quick Start

@@ -1,6 +1,6 @@
 # kount (0.0.1-alpha.0)
 
-[![codecov](https://codecov.io/github/karva-dev/kount/graph/badge.svg?token=6ETPKYTI5L)](https://codecov.io/github/karva-dev/kount)
+[![codecov](https://codecov.io/github/MatthewMckee4/kount/graph/badge.svg?token=6ETPKYTI5L)](https://codecov.io/github/MatthewMckee4/kount)
 
 A fast line counter for files and directories, written in Rust.
 
@@ -8,10 +8,10 @@ A fast line counter for files and directories, written in Rust.
 
 ```bash
 # On macOS and Linux.
-curl --proto '=https' --tlsv1.2 -LsSf https://github.com/karva-dev/kount/releases/latest/download/kount-installer.sh | sh
+curl --proto '=https' --tlsv1.2 -LsSf https://github.com/MatthewMckee4/kount/releases/latest/download/kount-installer.sh | sh
 
 # On Windows.
-powershell -ExecutionPolicy Bypass -c "irm https://github.com/karva-dev/kount/releases/latest/download/kount-installer.ps1 | iex"
+powershell -ExecutionPolicy Bypass -c "irm https://github.com/MatthewMckee4/kount/releases/latest/download/kount-installer.ps1 | iex"
 ```
 
 ## Usage
