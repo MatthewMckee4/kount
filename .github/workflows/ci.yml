@@ -156,5 +156,5 @@ jobs:
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           files: lcov.info
-          slug: karva-dev/kount
+          slug: MatthewMckee4/kount
           fail_ci_if_error: true
